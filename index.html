@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111111">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Life Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+<nav class="navigation">
+    <a href="#overview">Dashboard</a>
+    <a href="#tasks">My Tasks</a>
+    <a href="#expenses">Expenses</a>
+</nav>
+
+        <h1>Smart Life Manager</h1>
+        <p>Manage your day. Manage your money.</p>
+    </header>
+
+    <main class="dashboard">
+        <h2 id="overview">Welcome Back!</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="totalExpenses">₹0</p>
+            </div>
+        </div>
+
+        <section class="task-section">
+
+<section class="task-section">
+    <h2>My Expense Manager</h2>
+
+    <input type="text" id="expenseName"
+        placeholder="Expense description">
+
+    <input type="number" id="expenseAmount"
+        placeholder="Amount">
+
+    <select id="expenseType">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+    </select>
+
+    <button onclick="addExpense()">Add Transaction</button>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Income</h3>
+            <p id="totalIncome">₹0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Expenses</h3>
+            <p id="expenseTotal">₹0</p>
+        </div>
+
+        <div class="card">
+            <h3>Balance</h3>
+            <p id="balance">₹0</p>
+        </div>
+    </div>
+
+    <h3 style="margin-top:20px;">Transaction History</h3>
+    <ul id="expenseList"></ul>
+    <h2 style="margin-top:30px;">Financial Analytics</h2>
+
+<div class="card" style="margin-top:20px;">
+    <h3>Income vs Expenses</h3>
+    <canvas id="expenseChart"></canvas>
+</div>
+</section>
+
+            <h2>My Daily Tasks</h2>
+
+            <input type="text" id="taskInput"
+                placeholder="Enter your task">
+
+            <button onclick="addTask()">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    
+
+<script src="script.js"></script>
+</body>
+</html>
